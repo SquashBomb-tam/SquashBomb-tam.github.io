@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apps</title>
+<meta name="description" content="Public pages for the TrainLab Android app: its privacy policy.">
+<link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png">
+<style>
+  :root {
+    --stock: #ffffff;
+    --ink: #111111;
+    --ink-dim: #545454;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --stock: #121110; --ink: #f2efe9; --ink-dim: #b5afa6; }
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--stock); }
+  body {
+    margin: 0;
+    padding: 24px 16px 48px;
+    background: var(--stock);
+    color: var(--ink);
+    font-family: "Libre Franklin", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-text-size-adjust: 100%;
+  }
+  main {
+    max-width: 42rem;
+    margin: 0 auto;
+    border: 2px solid var(--ink);
+    padding: 10px 16px 18px;
+  }
+  h1 {
+    font-weight: 900;
+    font-size: clamp(2rem, 9vw, 3rem);
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    margin: 0 0 4px;
+  }
+  .rule-heavy { height: 10px; background: var(--ink); margin: 10px 0 14px; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { border-top: 1px solid var(--ink); padding: 12px 0; }
+  li:first-child { border-top-width: 5px; }
+  .app { display: block; font-weight: 900; font-size: 1.15rem; }
+  .what { display: block; color: var(--ink-dim); font-weight: 600; font-size: 0.95rem; }
+  a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Apps</h1>
+  <div class="rule-heavy" role="presentation"></div>
+  <ul>
+    <li>
+      <span class="app">TrainLab</span>
+      <span class="what">A strength-training log and planner for Android.</span>
+      <a href="/trainlab/privacy.html">Privacy policy</a>
+    </li>
+  </ul>
+</main>
+</body>
+</html>

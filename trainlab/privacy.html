@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrainLab privacy policy</title>
+<meta name="description" content="What the TrainLab Android app does with information.">
+<link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png">
+<!-- Published copy of public/privacy.html in the private trainlab repo (the same text as its mobile/PRIVACY.md). Change them together. -->
+<style>
+  :root {
+    --stock: #ffffff;
+    --ink: #111111;
+    --ink-dim: #545454;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --stock: #121110; --ink: #f2efe9; --ink-dim: #b5afa6; }
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--stock); }
+  body {
+    margin: 0;
+    padding: 24px 16px 48px;
+    background: var(--stock);
+    color: var(--ink);
+    font-family: "Libre Franklin", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-text-size-adjust: 100%;
+  }
+  main {
+    max-width: 42rem;
+    margin: 0 auto;
+    border: 2px solid var(--ink);
+    padding: 10px 16px 18px;
+  }
+  h1 {
+    font-weight: 900;
+    font-size: clamp(2rem, 9vw, 3rem);
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    margin: 0 0 4px;
+  }
+  .updated { margin: 0; font-weight: 600; color: var(--ink-dim); font-size: 0.9rem; }
+  .rule-heavy { height: 10px; background: var(--ink); margin: 10px 0 14px; }
+  h2 {
+    font-weight: 900;
+    font-size: 1.15rem;
+    line-height: 1.25;
+    margin: 0;
+    padding-top: 12px;
+    border-top: 5px solid var(--ink);
+  }
+  section { margin-top: 18px; }
+  section:first-of-type h2 { border-top-width: 1px; }
+  p, ul { margin: 8px 0 0; }
+  ul { padding-left: 1.2rem; }
+  li + li { margin-top: 8px; }
+  strong { font-weight: 800; }
+  a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 2px; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <h1>TrainLab privacy policy</h1>
+  <p class="updated">Last updated: 5 November 2026</p>
+  <div class="rule-heavy" role="presentation"></div>
+
+  <p>TrainLab is a strength-training log and planner for Android. This policy explains what the app does with information.</p>
+
+  <section>
+    <h2>Information stored on your device</h2>
+    <p>Everything you enter in TrainLab stays on your phone, in the app's own database: your workouts (exercises, sets, weights, reps, effort ratings and notes), your training blocks, custom exercises, your training profile (units, body weight, experience, training days, equipment, nutrition phase and any movements to avoid), the check-ins you fill in before a workout (sleep, stress, motivation, soreness and joint pain), and your settings. The planner, the Coach and every recommendation are worked out on the phone. TrainLab has no account system and no server of its own.</p>
+    <p>If you add an Anthropic API key for form check, it is kept in Android's encrypted secure storage, separately from the database. It is never included in a backup.</p>
+    <p>The app also keeps two small records about ads on the phone: whether you have bought Remove ads, and when the last full-screen ad was shown.</p>
+  </section>
+
+  <section>
+    <h2>Backups</h2>
+    <p>A backup is a file you make yourself from Settings. You choose where it goes: a folder on your phone, or any app you share it to, such as Google Drive or a message to yourself. It holds your training data and settings, never your API key. Importing reads a backup file you pick and merges it into the app.</p>
+    <p>If Android's own backup to your Google account is turned on, Android may include the app's database in that backup, as it does for most apps. That backup belongs to your Google account; the API key is left out of it.</p>
+  </section>
+
+  <section>
+    <h2>Information sent to other services</h2>
+    <ul>
+      <li><strong>Anthropic (form check).</strong> Form check appears only after you add your own Anthropic API key. When you start a review, the app takes eight still images from your video on the phone, scales them down and sends them to Anthropic's API with your key, together with the exercise's name and details from the app's catalogue, the weight and reps if you entered them, and any note you type. The video itself, and its sound, never leave the phone. Anthropic processes the request under your account, its own terms and its privacy policy. Nothing is sent unless you start a review.</li>
+      <li><strong>Google AdMob (advertising).</strong> The free app shows ads served by Google AdMob: a banner on some screens and, now and then, a full-screen ad after you finish a workout. To serve and measure ads and to prevent fraud, Google's ads software may collect your device's advertising identifier and app set identifier, your IP address and the approximate location derived from it, how you interact with ads, and information about the device and the app's performance. Where the law requires it, the app asks for your consent with Google's consent form before requesting ads, and you can change your choice later under Settings → Ads → Privacy options for ads. You can reset or delete your advertising identifier in Android's settings. Google's handling of this data is described at <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a>.</li>
+      <li><strong>Google Play (the Remove ads purchase).</strong> Buying Remove ads is handled entirely by Google Play, and TrainLab never sees your payment details. The app asks Google Play whether you own Remove ads when it starts and when you tap Restore purchase, and keeps the answer on the phone. Google's privacy policy is at <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</li>
+      <li><strong>Expo (app updates).</strong> TrainLab receives fixes through Expo's update service. When the app checks for an update, it sends Expo a random identifier created for this installation, the app's version and update channel and, if an update failed to start, the error message. It sends none of your training data. Expo's privacy policy is at <a href="https://expo.dev/privacy">https://expo.dev/privacy</a>.</li>
+    </ul>
+    <p>TrainLab does not sell your information, and it does not send your training data to advertisers.</p>
+  </section>
+
+  <section>
+    <h2>Camera and videos</h2>
+    <p>The camera is used only to film a set for form check, and the video library only to choose a clip for it. Both are used only when you ask. The still images are made on the phone and sent to Anthropic only when you start a review. Once they are made, TrainLab deletes its temporary copy of the clip and of the stills; a clip you chose from your phone stays where it was. TrainLab does not upload your videos anywhere and does not add them to your gallery.</p>
+  </section>
+
+  <section>
+    <h2>Deleting your data</h2>
+    <p>Settings → Danger zone → Delete all data removes your workouts, blocks, custom exercises and profile from the phone. Settings → Advanced → AI key → Remove key deletes your API key. Uninstalling the app removes everything it stored on the phone. Requests already sent to Anthropic are governed by your Anthropic account, and data collected for ads by Google's own controls described above.</p>
+  </section>
+
+  <section>
+    <h2>Children</h2>
+    <p>TrainLab is made for adults. It is not directed at children, and it does not knowingly collect information from children under 13.</p>
+  </section>
+
+  <section>
+    <h2>Changes</h2>
+    <p>Changes to this policy will be published with the app's updates and dated above.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Questions about this policy can be sent to the app's publisher at [CONTACT EMAIL], the email address also shown on the app's store listing.</p>
+  </section>
+</main>
+</body>
+</html>
